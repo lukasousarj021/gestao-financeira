@@ -1,0 +1,21 @@
+﻿# Dependencias Node.js
+**/node_modules/
+
+# Variaveis e segredos locais
+.env
+.env.*
+!.env.example
+
+# Saidas de build
+**/dist/
+**/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
